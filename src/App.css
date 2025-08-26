@@ -1,0 +1,32 @@
+.contenedor{
+  background-color: rgb(46, 165, 159);
+  padding: 30px;
+  border-radius: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 500px;
+  margin: 50px auto;
+  text-align: center;
+  box-shadow: 10px 10px 12px black;
+}
+
+.contenedorlista{
+  background-color: rgba(167, 161, 159, 0.842);
+  padding: 20px;
+  border-radius: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 800px;
+  margin: 50px auto;
+  text-align: center;
+  box-shadow: 10px 10px 12px black;
+}
+
+.contenedortabla{
+  background-color: rgb(247, 245, 244);
+  padding: 50px;
+  border-radius: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 550px;
+  margin: 50px auto;
+  text-align: center;
+  box-shadow: 10px 10px 12px black;
+}
